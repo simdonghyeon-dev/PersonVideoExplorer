@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonVideoExplorer.Core", "src\PersonVideoExplorer.Core\PersonVideoExplorer.Core.csproj", "{AAAF92E1-9306-50E7-A71C-2731E8AFA2E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonVideoExplorer.App", "src\PersonVideoExplorer.App\PersonVideoExplorer.App.csproj", "{1CAF0890-6E0B-54B9-A5CA-0B239D376315}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonVideoExplorer.Tests", "tests\PersonVideoExplorer.Tests\PersonVideoExplorer.Tests.csproj", "{D8DAE208-54BE-5A31-983F-FF58D15AE231}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAAF92E1-9306-50E7-A71C-2731E8AFA2E7}.Debug|x64.ActiveCfg = Debug|x64
+		{AAAF92E1-9306-50E7-A71C-2731E8AFA2E7}.Debug|x64.Build.0 = Debug|x64
+		{AAAF92E1-9306-50E7-A71C-2731E8AFA2E7}.Release|x64.ActiveCfg = Release|x64
+		{AAAF92E1-9306-50E7-A71C-2731E8AFA2E7}.Release|x64.Build.0 = Release|x64
+		{1CAF0890-6E0B-54B9-A5CA-0B239D376315}.Debug|x64.ActiveCfg = Debug|x64
+		{1CAF0890-6E0B-54B9-A5CA-0B239D376315}.Debug|x64.Build.0 = Debug|x64
+		{1CAF0890-6E0B-54B9-A5CA-0B239D376315}.Release|x64.ActiveCfg = Release|x64
+		{1CAF0890-6E0B-54B9-A5CA-0B239D376315}.Release|x64.Build.0 = Release|x64
+		{D8DAE208-54BE-5A31-983F-FF58D15AE231}.Debug|x64.ActiveCfg = Debug|x64
+		{D8DAE208-54BE-5A31-983F-FF58D15AE231}.Debug|x64.Build.0 = Debug|x64
+		{D8DAE208-54BE-5A31-983F-FF58D15AE231}.Release|x64.ActiveCfg = Release|x64
+		{D8DAE208-54BE-5A31-983F-FF58D15AE231}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
